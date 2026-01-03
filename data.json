@@ -1,0 +1,872 @@
+[
+  {
+    "Date": "2024-04-11 00:00:00",
+    "Standardlife": 39174,
+    "Scottish ": 224921,
+    "Aviva": 182482,
+    "Lloyds": 74251.0,
+    "Fidelty": 60305.0,
+    "Total": NaN,
+    "total": 520828.0
+  },
+  {
+    "Date": "2024-04-12 00:00:00",
+    "Standardlife": 39186,
+    "Scottish ": 225666,
+    "Aviva": 183713,
+    "Lloyds": 74225.0,
+    "Fidelty": NaN,
+    "Total": NaN,
+    "total": 522790.0
+  },
+  {
+    "Date": "2024-04-15 00:00:00",
+    "Standardlife": 39182,
+    "Scottish ": 224160,
+    "Aviva": 182328,
+    "Lloyds": 74635.0,
+    "Fidelty": NaN,
+    "Total": NaN,
+    "total": 520305.0
+  },
+  {
+    "Date": "2024-04-16 00:00:00",
+    "Standardlife": 39216,
+    "Scottish ": 221701,
+    "Aviva": 180553,
+    "Lloyds": 74007.0,
+    "Fidelty": 58518.0,
+    "Total": NaN,
+    "total": 515477.0
+  },
+  {
+    "Date": "2024-04-24 00:00:00",
+    "Standardlife": 39106,
+    "Scottish ": 224000,
+    "Aviva": 181984,
+    "Lloyds": 73724.0,
+    "Fidelty": 59322.0,
+    "Total": NaN,
+    "total": 518814.0
+  },
+  {
+    "Date": "2024-05-03 00:00:00",
+    "Standardlife": 39145,
+    "Scottish ": 231481,
+    "Aviva": 182344,
+    "Lloyds": 74196.0,
+    "Fidelty": 61100.0,
+    "Total": NaN,
+    "total": 527166.0
+  },
+  {
+    "Date": "2024-05-10 00:00:00",
+    "Standardlife": 39602,
+    "Scottish ": 236151,
+    "Aviva": 186188,
+    "Lloyds": 76035.0,
+    "Fidelty": 62000.0,
+    "Total": NaN,
+    "total": 537976.0
+  },
+  {
+    "Date": "2024-05-17 00:00:00",
+    "Standardlife": 39836,
+    "Scottish ": 238311,
+    "Aviva": 187223,
+    "Lloyds": 76855.0,
+    "Fidelty": 62624.0,
+    "Total": NaN,
+    "total": 542225.0
+  },
+  {
+    "Date": "2024-05-24 00:00:00",
+    "Standardlife": 39739,
+    "Scottish ": 235541,
+    "Aviva": 185387,
+    "Lloyds": 76633.0,
+    "Fidelty": 62672.0,
+    "Total": NaN,
+    "total": 537300.0
+  },
+  {
+    "Date": "2024-05-31 00:00:00",
+    "Standardlife": 39480,
+    "Scottish ": 236585,
+    "Aviva": 184214,
+    "Lloyds": 75322.0,
+    "Fidelty": 62234.0,
+    "Total": NaN,
+    "total": 535601.0
+  },
+  {
+    "Date": "2024-06-07 00:00:00",
+    "Standardlife": 39806,
+    "Scottish ": 238968,
+    "Aviva": 185669,
+    "Lloyds": 75650.0,
+    "Fidelty": 62158.0,
+    "Total": NaN,
+    "total": 540093.0
+  },
+  {
+    "Date": "2024-06-14 00:00:00",
+    "Standardlife": 39716,
+    "Scottish ": 237879,
+    "Aviva": 185059,
+    "Lloyds": 75735.0,
+    "Fidelty": 61435.0,
+    "Total": NaN,
+    "total": 538389.0
+  },
+  {
+    "Date": "2025-06-21 00:00:00",
+    "Standardlife": 39842,
+    "Scottish ": 240188,
+    "Aviva": 186838,
+    "Lloyds": 76686.0,
+    "Fidelty": 61710.0,
+    "Total": NaN,
+    "total": 543554.0
+  },
+  {
+    "Date": "2024-07-05 00:00:00",
+    "Standardlife": 40009,
+    "Scottish ": 243581,
+    "Aviva": 187606,
+    "Lloyds": 77097.0,
+    "Fidelty": 63979.0,
+    "Total": NaN,
+    "total": 548293.0
+  },
+  {
+    "Date": "2024-07-12 00:00:00",
+    "Standardlife": 40153,
+    "Scottish ": 245320,
+    "Aviva": 188805,
+    "Lloyds": 77502.0,
+    "Fidelty": 64297.0,
+    "Total": NaN,
+    "total": 551780.0
+  },
+  {
+    "Date": "2024-07-19 00:00:00",
+    "Standardlife": 40018,
+    "Scottish ": 241941,
+    "Aviva": 187418,
+    "Lloyds": 76458.0,
+    "Fidelty": 63800.0,
+    "Total": NaN,
+    "total": 545835.0
+  },
+  {
+    "Date": "2024-07-26 00:00:00",
+    "Standardlife": 39818,
+    "Scottish ": 242413,
+    "Aviva": 185618,
+    "Lloyds": 75708.0,
+    "Fidelty": 63433.0,
+    "Total": NaN,
+    "total": 543557.0
+  },
+  {
+    "Date": "2024-08-02 00:00:00",
+    "Standardlife": 40793,
+    "Scottish ": 243434,
+    "Aviva": 186718,
+    "Lloyds": 76502.0,
+    "Fidelty": 62715.0,
+    "Total": NaN,
+    "total": 547447.0
+  },
+  {
+    "Date": "2024-08-09 00:00:00",
+    "Standardlife": 40445,
+    "Scottish ": 241518,
+    "Aviva": 185228,
+    "Lloyds": 74500.0,
+    "Fidelty": 62391.0,
+    "Total": NaN,
+    "total": 541691.0
+  },
+  {
+    "Date": "2024-08-16 00:00:00",
+    "Standardlife": 40926,
+    "Scottish ": 248079,
+    "Aviva": 188409,
+    "Lloyds": 76495.0,
+    "Fidelty": 63902.0,
+    "Total": NaN,
+    "total": 553909.0
+  },
+  {
+    "Date": "2024-08-23 00:00:00",
+    "Standardlife": 41097,
+    "Scottish ": 246671,
+    "Aviva": 188627,
+    "Lloyds": 77120.0,
+    "Fidelty": 64118.0,
+    "Total": NaN,
+    "total": 553515.0
+  },
+  {
+    "Date": "2024-08-30 00:00:00",
+    "Standardlife": 41070,
+    "Scottish ": 250326,
+    "Aviva": 189007,
+    "Lloyds": 76819.0,
+    "Fidelty": 63437.0,
+    "Total": NaN,
+    "total": 557220.0
+  },
+  {
+    "Date": "2024-09-06 00:00:00",
+    "Standardlife": 40948,
+    "Scottish ": 245748,
+    "Aviva": 186488,
+    "Lloyds": 75982.0,
+    "Fidelty": 62236.0,
+    "Total": NaN,
+    "total": 549166.0
+  },
+  {
+    "Date": "2024-09-13 00:00:00",
+    "Standardlife": 41011,
+    "Scottish ": 248480,
+    "Aviva": 189050,
+    "Lloyds": 76450.0,
+    "Fidelty": 63552.0,
+    "Total": NaN,
+    "total": 554991.0
+  },
+  {
+    "Date": "2024-09-20 00:00:00",
+    "Standardlife": 41130,
+    "Scottish ": 251677,
+    "Aviva": 189941,
+    "Lloyds": 77033.0,
+    "Fidelty": 63507.0,
+    "Total": NaN,
+    "total": 559781.0
+  },
+  {
+    "Date": "2024-09-27 00:00:00",
+    "Standardlife": 41213,
+    "Scottish ": 257540,
+    "Aviva": 191732,
+    "Lloyds": 77965.0,
+    "Fidelty": 64259.0,
+    "Total": NaN,
+    "total": 568450.0
+  },
+  {
+    "Date": "2024-10-04 00:00:00",
+    "Standardlife": 41316,
+    "Scottish ": 258860,
+    "Aviva": 191713,
+    "Lloyds": 79063.0,
+    "Fidelty": 64400.0,
+    "Total": NaN,
+    "total": 570952.0
+  },
+  {
+    "Date": "2024-10-11 00:00:00",
+    "Standardlife": 41370,
+    "Scottish ": 259525,
+    "Aviva": 191795,
+    "Lloyds": 79158.0,
+    "Fidelty": 63409.0,
+    "Total": NaN,
+    "total": 571848.0
+  },
+  {
+    "Date": "2024-10-18 00:00:00",
+    "Standardlife": 41559,
+    "Scottish ": 261293,
+    "Aviva": 194049,
+    "Lloyds": 79859.0,
+    "Fidelty": 63933.0,
+    "Total": NaN,
+    "total": 576760.0
+  },
+  {
+    "Date": "2024-10-25 00:00:00",
+    "Standardlife": 41389,
+    "Scottish ": 262540,
+    "Aviva": 193043,
+    "Lloyds": 79241.0,
+    "Fidelty": 64561.0,
+    "Total": NaN,
+    "total": 576213.0
+  },
+  {
+    "Date": "2024-11-01 00:00:00",
+    "Standardlife": 41287,
+    "Scottish ": 259654,
+    "Aviva": 191056,
+    "Lloyds": 78241.0,
+    "Fidelty": 63134.0,
+    "Total": NaN,
+    "total": 570238.0
+  },
+  {
+    "Date": "2024-11-08 00:00:00",
+    "Standardlife": 41369,
+    "Scottish ": 264414,
+    "Aviva": 192112,
+    "Lloyds": 79687.0,
+    "Fidelty": 65067.0,
+    "Total": NaN,
+    "total": 577582.0
+  },
+  {
+    "Date": "2024-11-15 00:00:00",
+    "Standardlife": 41428,
+    "Scottish ": 264130,
+    "Aviva": 191560,
+    "Lloyds": 79644.0,
+    "Fidelty": 65900.0,
+    "Total": NaN,
+    "total": 576762.0
+  },
+  {
+    "Date": "2024-11-22 00:00:00",
+    "Standardlife": 41408,
+    "Scottish ": 264372,
+    "Aviva": 194321,
+    "Lloyds": 79631.0,
+    "Fidelty": 67159.0,
+    "Total": NaN,
+    "total": 579732.0
+  },
+  {
+    "Date": "2024-11-29 00:00:00",
+    "Standardlife": 41674,
+    "Scottish ": 270669,
+    "Aviva": 194303,
+    "Lloyds": 80472.0,
+    "Fidelty": 67848.0,
+    "Total": NaN,
+    "total": 587118.0
+  },
+  {
+    "Date": "2025-12-06 00:00:00",
+    "Standardlife": 41965,
+    "Scottish ": 274381,
+    "Aviva": 195465,
+    "Lloyds": 81157.0,
+    "Fidelty": 69891.0,
+    "Total": NaN,
+    "total": 592968.0
+  },
+  {
+    "Date": "2024-12-13 00:00:00",
+    "Standardlife": 41951,
+    "Scottish ": 275542,
+    "Aviva": 196124,
+    "Lloyds": 81484.0,
+    "Fidelty": 71583.0,
+    "Total": NaN,
+    "total": 595101.0
+  },
+  {
+    "Date": "2024-12-20 00:00:00",
+    "Standardlife": 41549,
+    "Scottish ": 268385,
+    "Aviva": 192500,
+    "Lloyds": 79422.0,
+    "Fidelty": 70934.0,
+    "Total": NaN,
+    "total": 581856.0
+  },
+  {
+    "Date": "2025-01-03 00:00:00",
+    "Standardlife": 41852,
+    "Scottish ": 275150,
+    "Aviva": 193633,
+    "Lloyds": 80271.0,
+    "Fidelty": 71251.0,
+    "Total": NaN,
+    "total": 590906.0
+  },
+  {
+    "Date": "2025-01-10 00:00:00",
+    "Standardlife": 42055,
+    "Scottish ": 276611,
+    "Aviva": 194644,
+    "Lloyds": 81126.0,
+    "Fidelty": 70327.0,
+    "Total": NaN,
+    "total": 594426.0
+  },
+  {
+    "Date": "2025-01-17 00:00:00",
+    "Standardlife": 42294,
+    "Scottish ": 279893,
+    "Aviva": 196781,
+    "Lloyds": 81686.0,
+    "Fidelty": 73782.0,
+    "Total": NaN,
+    "total": 600654.0
+  },
+  {
+    "Date": "2025-01-24 00:00:00",
+    "Standardlife": 42688,
+    "Scottish ": 287039,
+    "Aviva": 198108,
+    "Lloyds": 82939.0,
+    "Fidelty": 73046.0,
+    "Total": NaN,
+    "total": 610774.0
+  },
+  {
+    "Date": "2025-01-31 00:00:00",
+    "Standardlife": 42531,
+    "Scottish ": 288800,
+    "Aviva": 199370,
+    "Lloyds": 82979.0,
+    "Fidelty": 74275.0,
+    "Total": NaN,
+    "total": 613680.0
+  },
+  {
+    "Date": "2025-02-07 00:00:00",
+    "Standardlife": 42706,
+    "Scottish ": 290307,
+    "Aviva": 200489,
+    "Lloyds": 83320.0,
+    "Fidelty": 73705.0,
+    "Total": NaN,
+    "total": 616822.0
+  },
+  {
+    "Date": "2025-02-14 00:00:00",
+    "Standardlife": 42685,
+    "Scottish ": 291666,
+    "Aviva": 200727,
+    "Lloyds": 83650.0,
+    "Fidelty": 73855.0,
+    "Total": NaN,
+    "total": 618728.0
+  },
+  {
+    "Date": "2025-02-21 00:00:00",
+    "Standardlife": 42668,
+    "Scottish ": 290574,
+    "Aviva": 200162,
+    "Lloyds": 83801.0,
+    "Fidelty": 71631.0,
+    "Total": NaN,
+    "total": 617205.0
+  },
+  {
+    "Date": "2025-02-28 00:00:00",
+    "Standardlife": 42390,
+    "Scottish ": 287241,
+    "Aviva": 196916,
+    "Lloyds": 82879.0,
+    "Fidelty": 69029.0,
+    "Total": NaN,
+    "total": 609426.0
+  },
+  {
+    "Date": "NaT",
+    "Standardlife": 41774,
+    "Scottish ": 281862,
+    "Aviva": 195119,
+    "Lloyds": NaN,
+    "Fidelty": 66513.0,
+    "Total": NaN,
+    "total": NaN
+  },
+  {
+    "Date": "2025-03-14 00:00:00",
+    "Standardlife": 41158,
+    "Scottish ": 276385,
+    "Aviva": 193339,
+    "Lloyds": 79102.0,
+    "Fidelty": 66485.0,
+    "Total": NaN,
+    "total": 589984.0
+  },
+  {
+    "Date": "2025-03-21 00:00:00",
+    "Standardlife": 41469,
+    "Scottish ": 281080,
+    "Aviva": 195985,
+    "Lloyds": 81007.0,
+    "Fidelty": 66762.0,
+    "Total": NaN,
+    "total": 599541.0
+  },
+  {
+    "Date": "2025-04-25 00:00:00",
+    "Standardlife": 40700,
+    "Scottish ": 280275,
+    "Aviva": 192271,
+    "Lloyds": 77281.0,
+    "Fidelty": 66231.0,
+    "Total": NaN,
+    "total": 590527.0
+  },
+  {
+    "Date": "2025-05-02 00:00:00",
+    "Standardlife": 41117,
+    "Scottish ": 286181,
+    "Aviva": 194041,
+    "Lloyds": 77982.0,
+    "Fidelty": 68568.0,
+    "Total": NaN,
+    "total": 599321.0
+  },
+  {
+    "Date": "2025-05-09 00:00:00",
+    "Standardlife": 41374,
+    "Scottish ": 290128,
+    "Aviva": 196893,
+    "Lloyds": 79514.0,
+    "Fidelty": 68456.0,
+    "Total": NaN,
+    "total": 607909.0
+  },
+  {
+    "Date": "2025-05-16 00:00:00",
+    "Standardlife": 41924,
+    "Scottish ": 298579,
+    "Aviva": 197850,
+    "Lloyds": 81347.0,
+    "Fidelty": 72817.0,
+    "Total": NaN,
+    "total": 619700.0
+  },
+  {
+    "Date": "2025-05-23 00:00:00",
+    "Standardlife": 41829,
+    "Scottish ": 295447,
+    "Aviva": 198600,
+    "Lloyds": 81130.0,
+    "Fidelty": 71400.0,
+    "Total": NaN,
+    "total": 617005.0
+  },
+  {
+    "Date": "2025-05-30 00:00:00",
+    "Standardlife": 42043,
+    "Scottish ": 300700,
+    "Aviva": 200082,
+    "Lloyds": 81422.0,
+    "Fidelty": 73063.0,
+    "Total": NaN,
+    "total": 624247.0
+  },
+  {
+    "Date": "2025-06-06 00:00:00",
+    "Standardlife": 42030,
+    "Scottish ": 302322,
+    "Aviva": 201887,
+    "Lloyds": 81803.0,
+    "Fidelty": 72192.0,
+    "Total": NaN,
+    "total": 628042.0
+  },
+  {
+    "Date": "2025-06-13 00:00:00",
+    "Standardlife": 42210,
+    "Scottish ": 303777,
+    "Aviva": 203055,
+    "Lloyds": 82733.0,
+    "Fidelty": 73730.0,
+    "Total": NaN,
+    "total": 631775.0
+  },
+  {
+    "Date": "2025-06-20 00:00:00",
+    "Standardlife": 42290,
+    "Scottish ": 303276,
+    "Aviva": 202164,
+    "Lloyds": 82478.0,
+    "Fidelty": 73206.0,
+    "Total": NaN,
+    "total": 630208.0
+  },
+  {
+    "Date": "2025-06-27 00:00:00",
+    "Standardlife": 42268,
+    "Scottish ": 308888,
+    "Aviva": 202169,
+    "Lloyds": 82893.0,
+    "Fidelty": 74304.0,
+    "Total": NaN,
+    "total": 636218.0
+  },
+  {
+    "Date": "2025-07-04 00:00:00",
+    "Standardlife": 42699,
+    "Scottish ": 312347,
+    "Aviva": 204061,
+    "Lloyds": 84138.0,
+    "Fidelty": 73649.0,
+    "Total": NaN,
+    "total": 643245.0
+  },
+  {
+    "Date": "2025-07-11 00:00:00",
+    "Standardlife": 42875,
+    "Scottish ": 315080,
+    "Aviva": 204494,
+    "Lloyds": 84717.0,
+    "Fidelty": 74709.0,
+    "Total": NaN,
+    "total": 647166.0
+  },
+  {
+    "Date": "2025-07-18 00:00:00",
+    "Standardlife": 43096,
+    "Scottish ": 318412,
+    "Aviva": 206167,
+    "Lloyds": 85650.0,
+    "Fidelty": 75719.0,
+    "Total": NaN,
+    "total": 653325.0
+  },
+  {
+    "Date": "2025-07-25 00:00:00",
+    "Standardlife": 43280,
+    "Scottish ": 325126,
+    "Aviva": 208256,
+    "Lloyds": 86618.0,
+    "Fidelty": 76228.0,
+    "Total": NaN,
+    "total": 663280.0
+  },
+  {
+    "Date": "2025-08-01 00:00:00",
+    "Standardlife": 43515,
+    "Scottish ": 326580,
+    "Aviva": 208500,
+    "Lloyds": 87280.0,
+    "Fidelty": 75500.0,
+    "Total": NaN,
+    "total": 665875.0
+  },
+  {
+    "Date": "2025-08-08 00:00:00",
+    "Standardlife": 43287,
+    "Scottish ": 325673,
+    "Aviva": 210070,
+    "Lloyds": 86977.0,
+    "Fidelty": 77310.0,
+    "Total": NaN,
+    "total": 666007.0
+  },
+  {
+    "Date": "2025-08-15 00:00:00",
+    "Standardlife": 43362,
+    "Scottish ": 326966,
+    "Aviva": 210782,
+    "Lloyds": 87380.0,
+    "Fidelty": 77240.0,
+    "Total": NaN,
+    "total": 668490.0
+  },
+  {
+    "Date": "2025-08-22 00:00:00",
+    "Standardlife": 43600,
+    "Scottish ": 328460,
+    "Aviva": 211774,
+    "Lloyds": 87515.0,
+    "Fidelty": 77784.0,
+    "Total": NaN,
+    "total": 671350.0
+  },
+  {
+    "Date": "2025-08-29 00:00:00",
+    "Standardlife": 43545,
+    "Scottish ": 333325,
+    "Aviva": 212919,
+    "Lloyds": 87893.0,
+    "Fidelty": 77367.0,
+    "Total": NaN,
+    "total": 677682.0
+  },
+  {
+    "Date": "2025-09-05 00:00:00",
+    "Standardlife": 43556,
+    "Scottish ": 333560,
+    "Aviva": 214746,
+    "Lloyds": 87926.0,
+    "Fidelty": 78131.0,
+    "Total": NaN,
+    "total": 679788.0
+  },
+  {
+    "Date": "2025-09-12 00:00:00",
+    "Standardlife": 43759,
+    "Scottish ": 338305,
+    "Aviva": 218563,
+    "Lloyds": 89842.0,
+    "Fidelty": 79714.0,
+    "Total": NaN,
+    "total": 690670.0
+  },
+  {
+    "Date": "2025-09-19 00:00:00",
+    "Standardlife": 43937,
+    "Scottish ": 340884,
+    "Aviva": 218722,
+    "Lloyds": 89663.0,
+    "Fidelty": 81605.0,
+    "Total": NaN,
+    "total": 693206.0
+  },
+  {
+    "Date": "2025-09-26 00:00:00",
+    "Standardlife": 44204,
+    "Scottish ": 343945,
+    "Aviva": 221067,
+    "Lloyds": 90558.0,
+    "Fidelty": 82200.0,
+    "Total": NaN,
+    "total": 699774.0
+  },
+  {
+    "Date": "2025-10-03 00:00:00",
+    "Standardlife": 44438,
+    "Scottish ": 350575,
+    "Aviva": 224633,
+    "Lloyds": 91741.0,
+    "Fidelty": 82612.0,
+    "Total": NaN,
+    "total": 711387.0
+  },
+  {
+    "Date": "2025-10-10 00:00:00",
+    "Standardlife": 44743,
+    "Scottish ": 354402,
+    "Aviva": 227575,
+    "Lloyds": 92804.0,
+    "Fidelty": 81955.0,
+    "Total": NaN,
+    "total": 719504.0
+  },
+  {
+    "Date": "2025-10-17 00:00:00",
+    "Standardlife": 44541,
+    "Scottish ": 347258,
+    "Aviva": 226224,
+    "Lloyds": 92095.0,
+    "Fidelty": 83317.0,
+    "Total": NaN,
+    "total": 710118.0
+  },
+  {
+    "Date": "2025-10-24 00:00:00",
+    "Standardlife": 44806,
+    "Scottish ": 359297,
+    "Aviva": 226513,
+    "Lloyds": 93000.0,
+    "Fidelty": 85824.0,
+    "Total": NaN,
+    "total": 723616.0
+  },
+  {
+    "Date": "2025-10-31 00:00:00",
+    "Standardlife": 45564,
+    "Scottish ": 365864,
+    "Aviva": 229686,
+    "Lloyds": 95482.0,
+    "Fidelty": 88792.0,
+    "Total": NaN,
+    "total": 736596.0
+  },
+  {
+    "Date": "2025-11-07 00:00:00",
+    "Standardlife": 45486,
+    "Scottish ": 360349,
+    "Aviva": 227442,
+    "Lloyds": 95203.0,
+    "Fidelty": 86500.0,
+    "Total": NaN,
+    "total": 728480.0
+  },
+  {
+    "Date": "2025-11-14 00:00:00",
+    "Standardlife": 45658,
+    "Scottish ": 360011,
+    "Aviva": 229979,
+    "Lloyds": 96048.0,
+    "Fidelty": 86158.0,
+    "Total": NaN,
+    "total": 731696.0
+  },
+  {
+    "Date": "2025-11-21 00:00:00",
+    "Standardlife": 45210,
+    "Scottish ": 350713,
+    "Aviva": 224994,
+    "Lloyds": 93705.0,
+    "Fidelty": 85292.0,
+    "Total": NaN,
+    "total": 714622.0
+  },
+  {
+    "Date": "2025-11-28 00:00:00",
+    "Standardlife": 45416,
+    "Scottish ": 361856,
+    "Aviva": 232041,
+    "Lloyds": 94506.0,
+    "Fidelty": 88150.0,
+    "Total": NaN,
+    "total": 733819.0
+  },
+  {
+    "Date": "2025-12-05 00:00:00",
+    "Standardlife": 45245,
+    "Scottish ": 362671,
+    "Aviva": 231874,
+    "Lloyds": 94260.0,
+    "Fidelty": 88580.0,
+    "Total": NaN,
+    "total": 734050.0
+  },
+  {
+    "Date": "2025-12-12 00:00:00",
+    "Standardlife": 45480,
+    "Scottish ": 362609,
+    "Aviva": 234062,
+    "Lloyds": 94383.0,
+    "Fidelty": 87067.0,
+    "Total": NaN,
+    "total": 736534.0
+  },
+  {
+    "Date": "2025-12-19 00:00:00",
+    "Standardlife": 45242,
+    "Scottish ": 360988,
+    "Aviva": 233255,
+    "Lloyds": 93541.0,
+    "Fidelty": 88445.0,
+    "Total": NaN,
+    "total": 733026.0
+  },
+  {
+    "Date": "2025-12-26 00:00:00",
+    "Standardlife": 45520,
+    "Scottish ": 366192,
+    "Aviva": 235895,
+    "Lloyds": 94885.0,
+    "Fidelty": 88937.0,
+    "Total": NaN,
+    "total": 742492.0
+  },
+  {
+    "Date": "2026-01-02 00:00:00",
+    "Standardlife": 45622,
+    "Scottish ": 369242,
+    "Aviva": 235690,
+    "Lloyds": 95484.0,
+    "Fidelty": 88298.0,
+    "Total": NaN,
+    "total": 746048.0
+  }
+]

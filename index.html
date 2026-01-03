@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investment Dashboard - Monthly Progress Tracker</title>
+    <meta name="description"
+        content="Track your investment portfolio's monthly progress with detailed analytics and visualizations">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>📈 Investment Dashboard</h1>
+            <p>Track your portfolio's month-to-month performance</p>
+        </header>
+
+        <!-- Performance Metrics Panel -->
+        <div id="metricsPanel" class="metrics-panel"></div>
+
+        <!-- Charts Section -->
+        <div class="charts-section">
+            <div class="chart-container">
+                <h3 class="chart-title">📊 Portfolio Growth Over Time</h3>
+                <canvas id="lineChart"></canvas>
+            </div>
+            <div class="chart-container">
+                <h3 class="chart-title">🥧 Current Allocation</h3>
+                <canvas id="donutChart"></canvas>
+            </div>
+        </div>
+
+        <!-- Month-over-Month Bar Chart -->
+        <div class="bar-chart-section">
+            <h3 class="chart-title">📈 Month-over-Month Change</h3>
+            <canvas id="barChart"></canvas>
+        </div>
+
+        <!-- Individual Investments -->
+        <div id="investmentsContainer" class="investments-grid"></div>
+
+        <!-- Total Summary (Excluding Fidelity) -->
+        <div id="totalCard" class="total-card"></div>
+
+        <footer class="footer">
+            <p>Last Updated: <span id="lastUpdate"></span></p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
